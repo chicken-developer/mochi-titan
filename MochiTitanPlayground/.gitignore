@@ -1,0 +1,52 @@
+# Ignore all files by default, but scan all directories.
+*
+!*/
+
+# Git files and project file.
+!/.gitignore
+!/.gitattributes
+!/*.uproject
+
+# Source, config and plugins.
+!/Source/**
+!/Config/**
+!/Plugins/**
+
+# Only .uasset and .umap files from /Content (tracked by Git LFS).
+# If you allow other file types here, track them in .gitattributes too.
+!/Content/**/*.uasset
+!/Content/**/*.umap
+# Per-map settings saved next to the maps (plain text).
+!/Content/**/*.ini
+
+# Raw source assets (tracked by Git LFS).
+!/RawContent/**
+
+# Temporary assets cooked by Houdini Engine.
+/Content/HoudiniEngine/Temp/
+
+# Houdini backups and lock files.
+backup/
+*.hip.lock
+*.hiplc.lock
+*.hipnc.lock
+*.hdalock
+
+# Build output of the plugins (rebuilt from source).
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+
+# Python.
+__pycache__/
+*.py[cod]
+
+# OS / editor files.
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+*~
+*.sw[a-p]
+.vs/
+.idea/
